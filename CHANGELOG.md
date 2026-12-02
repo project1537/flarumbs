@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.9.0 - 2026-12-02
+
+### Added
+
+- **medresanet/flarum-gate** 2.0 and 2.0.1 (Flarum 2.1): the tabs of the extension page (Ustanove, Tekstovi zida, Pristup) and the Pristup tab, which checks that guests cannot view the forum. Gate 2.0.1 adds no strings; with an older release of this pack, these appear in English.
+
 ## 3.8.0 - 2026-11-22
 
 ### Added
