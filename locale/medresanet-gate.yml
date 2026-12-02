@@ -1,5 +1,9 @@
 medresanet-gate:
   admin:
+    access_heading: "Pristup gostiju"
+    access_help_text: "Zid za prijavu samo prekriva platformu, a njen sadržaj štite Flarumove dozvole. Gosti ne smiju imati dozvolu „{permission}“, ni globalno ni na bilo kojoj oznaci."
+    access_ok_text: "Gosti ne mogu pregledati forum: sadržaj platforme vide samo članovi."
+    access_permissions_button: "Otvori dozvole"
     add_button: "Dodaj ustanovu"
     add_heading: "Nova ustanova"
     delete_button: "Obriši"
@@ -20,6 +24,9 @@ medresanet-gate:
     replace_logo_button: "Zamijeni logotip"
     retry_button: "Pokušaj ponovo"
     short_name_label: "Kratki naziv"
+    tab_access: "Pristup"
+    tab_institutions: "Ustanove"
+    tab_texts: "Tekstovi zida"
     text_description_label: "Opis ispod naslova"
     text_footer_left_help: "{year} se zamjenjuje tekućom godinom, a {title} nazivom platforme."
     text_footer_left_label: "Podnožje, lijevo"
