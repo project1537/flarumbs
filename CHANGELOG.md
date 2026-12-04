@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.9.1 - 2026-12-04
+
+### Added
+
+- **medresanet/flarum-gate** 2.0.2: the message shown when the wall's page could not be loaded („Stranica se nije mogla učitati. Provjerite vezu i pokušajte ponovo.“). With an older release of this pack, it appears in English.
+
 ## 3.9.0 - 2026-12-02
 
 ### Added
