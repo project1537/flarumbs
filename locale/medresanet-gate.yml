@@ -75,6 +75,7 @@ medresanet-gate:
     resend_sent_message: "E-mail za potvrdu je ponovo poslan."
     retry_button: "Pokušaj ponovo"
     sent_button: "Poslano"
+    wall_load_error_message: "Stranica se nije mogla učitati. Provjerite vezu i pokušajte ponovo."
     stats:
       discussions_label: "{count, plural, one {tema} few {teme} other {tema}}"
       members_label: "{count, plural, one {član} few {člana} other {članova}}"
