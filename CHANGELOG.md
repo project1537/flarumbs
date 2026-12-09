@@ -8,7 +8,7 @@
 
 ### Not yet translated
 
-- 136 keys of the core admin (advanced session settings, app icon and splash screen, e-mail bounce handling, icon picker, page sections). They are shown to administrators only.
+- 137 core keys, almost all for administrators and moderators: admin pages (session lengths, app icon and splash screen, e-mail bounce handling, page sections), the icon picker, image upload messages, the user edit dialog's bounce flag, and two search gambits (`source` for posts, `bounced` for users).
 
 ## 3.9.1 - 2026-12-04
 
