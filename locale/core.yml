@@ -578,10 +578,13 @@ core:
     # These translations are used by the composer controls.
     composer:
       close_tooltip: "Zatvori"
+      discard_button: "Odbaci"
       exit_full_screen_tooltip: "Izađi iz prikaza preko cijelog ekrana"
       full_screen_tooltip: "Prikaz preko cijelog ekrana"
+      keep_writing_button: "Nastavi pisati"
       minimize_tooltip: "Smanji"
       preview_tooltip: "Pregled"
+      restore_tooltip: "Vrati"
 
     # These translations are used by the composer when starting a discussion.
     composer_discussion:
@@ -660,8 +663,11 @@ core:
       all_discussions_link: => core.ref.all_discussions
       cannot_start_discussion_button: "Pokretanje teme nije moguće"
       mark_all_as_read_confirmation: "Jeste li sigurni da želite sve teme označiti kao pročitane?"
+      mark_all_as_read_button: => core.ref.mark_all_as_read
       mark_all_as_read_tooltip: => core.ref.mark_all_as_read
       meta_title_text: => core.ref.all_discussions
+      mark_filtered_as_read_button: "Označi kao pročitano"
+      mark_filtered_as_read_confirmation: "Jeste li sigurni da želite teme koje odgovaraju trenutnim filterima označiti kao pročitane?"
       refresh_tooltip: => core.ref.refresh
       start_discussion_button: => core.ref.start_a_discussion
       skip_to_main_content: "Preskoči na glavni sadržaj"
@@ -693,6 +699,7 @@ core:
     # These translations are used by the Notifications dropdown, a.k.a. "the bell".
     notifications:
       delete_all_confirm: "Jeste li sigurni da želite obrisati sva obavještenja? Ova radnja se ne može poništiti."
+      delete_all_button: "Obriši sve"
       delete_all_tooltip: "Obriši sva obavještenja"
       discussion_renamed_text: "{username} – izmjena naslova teme"
       empty_text: "Nema obavještenja"
@@ -707,6 +714,10 @@ core:
       edited_text: "Uređeno"
       edited_tooltip: "{username} · uređeno {ago}"
       number_tooltip: "Objava br. {number}"
+      source_api_label: "API"
+      source_api_tooltip: "Objavljeno putem API-ja"
+      source_app_tooltip: "Objavljeno putem povezane aplikacije"
+      source_text: "putem {source}"
 
     # These translations are used by the post control buttons.
     post_controls:
@@ -850,6 +861,11 @@ core:
       edit_button: => core.ref.edit
       toggle_dropdown_accessible_label: "Prikaži/sakrij meni upravljanja korisnikom"
 
+    # These translations are used in the alert shown when email to the user has bounced or was reported as spam.
+    user_email_bounced:
+      alert_message: "E-mail poslan na adresu {email} je vraćen ili je prijavljen kao neželjena pošta. Provjerite svoju e-mail adresu ili se obratite administratoru."
+      update_button: "Promijeni e-mail"
+
     # These translations are used in the alert that is shown when a new user has not confirmed their email address.
     user_email_confirmation:
       alert_message: => core.ref.confirmation_email_sent
@@ -967,6 +983,11 @@ core:
     # These translations are used in modals.
     modal:
       close: "Zatvori"
+
+    # These translations are used in the confirmation modal.
+    confirm_modal:
+      cancel_button: "Odustani"
+      confirm_button: "Potvrdi"
 
     # These translations are used in multi-select components.
     multi_select:
@@ -1109,7 +1130,15 @@ core:
       method_not_allowed: "Ova stranica ne podržava taj način zahtjeva."
       not_authenticated: "Nemate pristup ovoj stranici. Prijavite se i pokušajte ponovo."
       not_found: "Tražena stranica nije pronađena."
+      not_found_actions_label: "Kuda dalje"
+      not_found_description: "Ova stranica nije pronađena. Možda je premještena ili se za njen pregled trebate prijaviti."
+      not_found_discussions_link: "Pregledaj sve teme"
+      not_found_home_link: "Idi na početnu stranicu"
       not_found_return_link: "Nazad na početnu stranicu: {forum}"
+      not_found_search_button: "Pretraži"
+      not_found_search_label: "Pretraži platformu"
+      not_found_search_placeholder: "Pretraži teme"
+      not_found_title: "Stranica nije pronađena"
       permission_denied: "Nemate dozvolu za pristup ovoj stranici."
       unknown: "Došlo je do greške pri učitavanju stranice."
 
@@ -1118,6 +1147,11 @@ core:
       all_discussions_heading: => core.ref.all_discussions
       next_page_button: => core.ref.next_page
       previous_page_button: => core.ref.previous_page
+
+    # Translations in this namespace are displayed on the page shown when the forum can't be reached (offline).
+    offline:
+      text: "Nema veze s platformom {forum}. Provjerite internet vezu: stranica će se ponovo učitati čim veza bude uspostavljena."
+      title: "Nema veze"
 
     # Translations in this namespace are displayed by the basic HTML forum layout.
     layout:
@@ -1185,6 +1219,8 @@ core:
         footer:
           main_text: "Ovaj e-mail poslan je na adresu {email} jer ste pretplaćeni na obavještenja „{type}“ edukativne platforme [{forumTitle}]({forumUrl})."
           main_text_plain: "Ovaj e-mail poslan je na adresu {email} jer ste pretplaćeni na obavještenja „{type}“ edukativne platforme {forumTitle}."
+          main_text_generic: "Ovaj e-mail poslan je na adresu {email} jer su e-mail obavještenja uključena za Vaš korisnički račun na edukativnoj platformi [{forumTitle}]({forumUrl})."
+          main_text_generic_plain: "Ovaj e-mail poslan je na adresu {email} jer su e-mail obavještenja uključena za Vaš korisnički račun na edukativnoj platformi {forumTitle}."
           unsubscribe_text: "Ako više ne želite primati ovu vrstu obavještenja, [otkažite pretplatu ovdje]({unsubscribeLink})."
           unsubscribe_text_plain: "Ako više ne želite primati ovu vrstu obavještenja, pretplatu možete otkazati ovdje: {unsubscribeLink}"
           settings_text: "Postavkama obavještenja možete upravljati [ovdje]({settingsLink})."

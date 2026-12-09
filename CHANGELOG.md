@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.10.0 - 2026-12-09
+
+### Added
+
+- **Flarum core 2.1** (checked against 2.1.0-beta.4): the "Page not found" page (title, text, links, search), the offline page („Nema veze“), the composer's „Odbaci“ / „Nastavi pisati“ / „Vrati“, "mark the filtered discussions as read", „Obriši sve“ notifications, the "via API / connected app" byline of posts, the bounced-email alert, the confirmation dialog buttons, and the generic footer of notification e-mails. With an older release of this pack, these appear in English. The page-not-found text leaves out core's "Here are a couple of ways back in": guests on a Gate wall see one link only.
+
+### Not yet translated
+
+- 136 keys of the core admin (advanced session settings, app icon and splash screen, e-mail bounce handling, icon picker, page sections). They are shown to administrators only.
+
 ## 3.9.1 - 2026-12-04
 
 ### Added
