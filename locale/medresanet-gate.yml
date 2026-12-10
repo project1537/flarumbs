@@ -57,6 +57,8 @@ medresanet-gate:
   forum:
     card_label: "Prijava i registracija"
     change_email_button: "Promjena e-mail adrese"
+    cookie_consent:
+      return_path: "Pamti stranicu koju ste otvorili prije prijave, da biste se nakon prijave vratili na nju. Čuva se najviše 30 minuta."
     confirm_email_text: "Poslali smo e-mail za potvrdu na adresu {email}. Ako uskoro ne stigne, provjerite folder neželjene pošte."
     confirm_email_title: "Potvrdite e-mail"
     email_change_text: "Adresa se mijenja u ovu kada otvorite link iz tog e-maila."

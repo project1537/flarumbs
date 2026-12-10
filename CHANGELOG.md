@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- **MEDRESA.NET Gate**: the description of the `flarum_gate_return` cookie in the fof/cookie-consent preferences dialog (`medresanet-gate.forum.cookie_consent.return_path`). Needs the Gate release that declares the cookie; with an older Gate the key is unused.
+
 ## 3.10.0 - 2026-12-09
 
 ### Added
