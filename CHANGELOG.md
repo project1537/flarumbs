@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.10.2 - 2026-12-11
+
+### Changed
+
+- **fof/terms**: the forum strings no longer say „uvjeti korištenja“. The same dialog and alert appear for every policy (rules, privacy policy, age statement), so they now speak of a changed document, and the policy's own name, shown in the dialog, says which one. The update dialog is titled „Obavještenje o izmjenama“; the alert says „Izmijenili smo dokumente platforme…“ and links „Pregledajte i prihvatite izmjene“. The user settings label, the moderators' state button and dialog, and the GDPR export and erasure descriptions follow the same wording. Admin strings are unchanged.
+
 ## 3.10.1 - 2026-12-10
 
 ### Added

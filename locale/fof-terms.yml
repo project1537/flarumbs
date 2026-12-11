@@ -49,34 +49,34 @@ fof-terms:
             must-accept: "Morate prihvatiti dokument „{policy}“."
 
         accept-modal:
-            title: "Izmjena uvjeta korištenja"
-            updated-at: "Uvjeti su izmijenjeni {date}"
-            updated-recently: "Uvjeti su izmijenjeni od vaše posljednje posjete"
-            i-accept: "Prihvatam novu verziju: <a>{policy}</a>"
+            title: "Obavještenje o izmjenama"
+            updated-at: "Dokument je izmijenjen {date}"
+            updated-recently: "Dokument je izmijenjen nakon vaše posljednje posjete"
+            i-accept: "Prihvatam izmijenjeni dokument: <a>{policy}</a>"
             accept: "Potvrdi"
             close: "Hvala na prihvatanju. Sada se možete vratiti na platformu."
 
         state-modal:
-            title: "Prihvaćeni uvjeti korisnika {username}"
+            title: "Prihvaćeni dokumenti korisnika {username}"
             accepted-at: "Prihvaćeno {date}"
             not-accepted: "Nije prihvaćeno"
 
         update-alert:
-            must-accept-message: "Pristup vašem korisničkom računu privremeno je ograničen dok ne pregledate nove uvjete korištenja."
-            can-accept-message: "Nedavno smo izmijenili uvjete korištenja. Da biste nastavili koristiti platformu, morate ih prihvatiti."
-            can-accept-optional-message: "Nedavno smo izmijenili uvjete korištenja. Možete ih pregledati kada vam odgovara."
-            review: "Kliknite ovdje da pregledate i prihvatite nove uvjete"
+            must-accept-message: "Pristup vašem korisničkom računu privremeno je ograničen dok ne pregledate izmijenjene dokumente."
+            can-accept-message: "Izmijenili smo dokumente platforme. Da biste nastavili koristiti platformu, prihvatite izmjene."
+            can-accept-optional-message: "Izmijenili smo dokumente platforme. Možete ih pregledati kad vam odgovara."
+            review: "Pregledajte i prihvatite izmjene"
             close: "Zatvori"
 
         user_settings:
-            optional_policies_label: "Pravila i uvjeti"
+            optional_policies_label: "Dokumenti platforme"
 
         user_controls:
-            state_button: "Prihvaćeni uvjeti"
+            state_button: "Prihvaćeni dokumenti"
 
 flarum-gdpr:
     lib:
         data:
             userpolicydata:
-                export_description: "Podaci o tome koje je uvjete korištenja korisnik prihvatio"
-                delete_description: "Briše podatke o prihvatanju uvjeta korištenja"
+                export_description: "Podaci o tome koje je dokumente platforme korisnik prihvatio"
+                delete_description: "Briše podatke o prihvatanju dokumenata platforme"
